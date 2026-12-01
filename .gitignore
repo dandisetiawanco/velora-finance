@@ -1,0 +1,39 @@
+# Dependencies & Build Artifacts
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local SQLite Databases & Journals (NEVER commit local user databases)
+*.db
+*.db-wal
+*.db-shm
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.sqlite
+*.sqlite3
+
+# Secrets & Environment Files (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Design Source Protection (Keep editable master .figcraft separate)
+*.figcraft
+
+# Logs, Caches & OS Artifacts
+*.log
+npm-debug.log*
+.DS_Store
+.turbo/
+.cache/
+tmp/
+.antigravity/

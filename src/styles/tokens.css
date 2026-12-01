@@ -1,0 +1,138 @@
+/* VELORA Design Tokens: extracted from VELORA-Financial-Intelligence.figcraft */
+
+:root {
+  color-scheme: light dark;
+
+  /* Brand Blue Spectrum */
+  --brand-meta-blue: #0866ff;
+  --velora-logo-left: #0866ff;
+  --velora-logo-right: #0047c7;
+  --brand-deep-blue: #0047c7;
+  --brand-electric-blue: #3478ff;
+  --brand-crystal-blue: #9bcbff;
+  --brand-glacier-blue: #dcebff;
+
+  /* Expressive Accents */
+  --accent-vivid-orange: #ff7139;
+  --accent-vivid-orange-hover: #ff8250;
+  --accent-vivid-orange-loading: #ff9c73;
+  --accent-sun-yellow: #ffd447;
+  --accent-fresh-lime: #bdf478;
+  --accent-soft-lavender: #c9bcff;
+  --accent-mint: #a8ebcf;
+
+  /* Surfaces & Neutrals (Light Default) */
+  --surface-canvas: #f4f7fc;
+  --surface-card: #ffffff;
+  --surface-elevated: #ffffff;
+  --surface-subtle: #f8fafd;
+  --surface-muted: #eef3fa;
+  --surface-nav-active: #e6f0ff;
+
+  /* Typography */
+  --text-primary: #101828;
+  --text-ink: #182230;
+  --text-secondary: #475569;
+  --text-muted: #526175;
+  --text-on-dark: #f5f8ff;
+  --text-on-accent: #101828;
+
+  /* Borders & Tactile Shadow */
+  --border-default: #e0e7f0;
+  --border-strong: #cbd5e1;
+  --border-tactile: #101828;
+  --shadow-tactile-color: #101828;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-popover: 0 18px 44px rgba(16, 24, 40, 0.16);
+
+  /* Semantic Status */
+  --semantic-income: #24b47e;
+  --semantic-income-text: #0e7a52;
+  --semantic-income-bg: #d9f7e9;
+  --semantic-warning: #f59e0b;
+  --semantic-warning-bg: #fff3c4;
+  --semantic-expense: #ef4444;
+  --semantic-expense-text: #c81e1e;
+  --semantic-expense-bg: #fee2e2;
+  --semantic-info: #0866ff;
+
+  /* Spacing & Radii */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+
+  /* Motion Durations */
+  --motion-micro: 150ms;
+  --motion-nav: 220ms;
+  --motion-modal: 300ms;
+  --motion-complex: 420ms;
+
+  /* Shell Metrics */
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 72px;
+  --topbar-height: 68px;
+
+  accent-color: var(--brand-meta-blue);
+  scrollbar-color: #94a3b8 transparent;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+/* VELORA Dark Mode (Deep Space #080E1C & Dark Surface #111B2C) */
+[data-velora-theme="dark"] {
+  color-scheme: dark;
+  --brand-meta-blue: #3478ff;
+  --velora-logo-left: #60a5fa;
+  --velora-logo-right: #bdf478;
+  --brand-deep-blue: #0866ff;
+  --brand-electric-blue: #60a5fa;
+  --brand-crystal-blue: #9bcbff;
+  --brand-glacier-blue: #172b4d;
+
+  --surface-canvas: #080e1c;
+  --surface-card: #111b2c;
+  --surface-elevated: #18263c;
+  --surface-subtle: #142136;
+  --surface-muted: #1b2a42;
+  --surface-nav-active: #162b4d;
+
+  --text-primary: #f5f8ff;
+  --text-ink: #e2eaf8;
+  --text-secondary: #a4b4cc;
+  --text-muted: #93a6c2;
+
+  --border-default: #29384f;
+  --border-strong: #374a67;
+  --border-tactile: #f5f8ff;
+  --shadow-tactile-color: #030711;
+  --shadow-card: 0 2px 8px rgba(3, 7, 17, 0.35);
+  --shadow-popover: 0 24px 54px rgba(2, 6, 16, 0.72);
+
+  --semantic-income: #24b47e;
+  --semantic-income-text: #4ade80;
+  --semantic-income-bg: rgba(36, 180, 126, 0.16);
+  --semantic-warning: #fbbf24;
+  --semantic-warning-bg: rgba(251, 191, 36, 0.16);
+  --semantic-expense: #f87171;
+  --semantic-expense-text: #fca5a5;
+  --semantic-expense-bg: rgba(248, 113, 113, 0.16);
+  --semantic-info: #60a5fa;
+
+  scrollbar-color: #475569 transparent;
+}

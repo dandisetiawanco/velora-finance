@@ -1,0 +1,39 @@
+PROPRIETARY COMMERCIAL SOFTWARE LICENSE NOTICE
+
+Copyright (c) 2026 NGOPREK DIGITAL.
+All rights reserved.
+
+VELORA Financial Intelligence ("VELORA") is proprietary commercial software
+owned and maintained by NGOPREK DIGITAL (https://www.ngoprekdigital.site/).
+
+RESTRICTIONS ON USE AND DISTRIBUTION
+
+1. Proprietary Ownership
+   All original source code, application architecture, financial calculation
+   services, database schemas, UI components, design tokens, brand marks,
+   documentation, and showcase assets created for VELORA are the exclusive
+   intellectual property of NGOPREK DIGITAL unless explicitly noted otherwise.
+
+2. Prohibited Actions Without Prior Written Authorization
+   Unauthorized copying, modification, public publication, redistribution,
+   sublicensing, resale, hosted SaaS resale, or commercial distribution of
+   VELORA, in whole or in part, is strictly prohibited without prior written
+   authorization from the rights holder.
+
+3. Private Master Repository
+   Access to this private repository does not grant an open-source license,
+   commercial redistribution right, or customer license. Formal customer and
+   commercial licensing agreements will be issued separately by the owner.
+
+4. Third-Party Software and Assets
+   This notice governs only the original proprietary components of VELORA and
+   does not override applicable third-party open-source or font licenses.
+   All third-party dependencies retain their respective copyright notices and
+   license obligations as cataloged in THIRD_PARTY_LICENSES.md.
+
+5. No Warranty (Commercial Preview)
+   This Commercial Preview (v0.1.0) is provided strictly for internal
+   development, evaluation, and demonstration purposes and is not certified
+   for audited statutory accounting, tax filing, or regulated banking use.
+
+Contact: https://www.ngoprekdigital.site/
