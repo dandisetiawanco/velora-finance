@@ -1,0 +1,94 @@
+<svg width="1160" height="440" viewBox="0 0 1160 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>VELORA Design System and Tactile Component Overview</title>
+  <rect width="1160" height="440" rx="22" fill="#F4F7FC" stroke="#E0E7F0" stroke-width="1.5"/>
+
+  <text x="36" y="42" fill="#0866FF" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2">VELORA DESIGN LANGUAGE (IMPLEMENTED SEMANTIC TOKENS)</text>
+  <text x="36" y="68" fill="#101828" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="800">Meta Blue Identity, Tactile Orange Actions &amp; WCAG AA Contrast</text>
+
+  <!-- Palette Row -->
+  <g transform="translate(36 92)">
+    <rect width="204" height="84" rx="14" fill="#0866FF"/>
+    <text x="16" y="48" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="800">Meta Blue</text>
+    <text x="16" y="68" fill="#DCEBFF" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">#0866FF | 4.82:1 AA</text>
+
+    <rect x="220" width="204" height="84" rx="14" fill="#FF7139" stroke="#101828" stroke-width="2"/>
+    <text x="236" y="48" fill="#101828" font-family="Inter, sans-serif" font-size="14" font-weight="800">Vivid Orange</text>
+    <text x="236" y="68" fill="#182230" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">#FF7139 | 6.48:1 AA</text>
+
+    <rect x="440" width="204" height="84" rx="14" fill="#BDF478" stroke="#101828" stroke-width="2"/>
+    <text x="456" y="48" fill="#101828" font-family="Inter, sans-serif" font-size="14" font-weight="800">Fresh Lime</text>
+    <text x="456" y="68" fill="#182230" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">#BDF478 | 13.84:1 AAA</text>
+
+    <rect x="660" width="204" height="84" rx="14" fill="#FFD447" stroke="#101828" stroke-width="2"/>
+    <text x="676" y="48" fill="#101828" font-family="Inter, sans-serif" font-size="14" font-weight="800">Sun Yellow</text>
+    <text x="676" y="68" fill="#182230" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">#FFD447 | Alerts &amp; Utility</text>
+
+    <rect x="880" width="208" height="84" rx="14" fill="#080E1C"/>
+    <text x="896" y="48" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="14" font-weight="800">Deep Space</text>
+    <text x="896" y="68" fill="#A4B4CC" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">#080E1C | 18.12:1 AAA</text>
+  </g>
+
+  <!-- Signature Tactile Button System -->
+  <rect x="36" y="198" width="536" height="206" rx="18" fill="#FFFFFF" stroke="#E0E7F0" stroke-width="1.5"/>
+  <text x="58" y="228" fill="#475569" font-family="Inter, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">SIGNATURE TACTILE BUTTONS (44PX+ TARGETS)</text>
+
+  <g transform="translate(58 248)">
+    <rect x="3" y="3" width="166" height="44" rx="13" fill="#101828"/>
+    <rect width="166" height="44" rx="13" fill="#FF7139" stroke="#101828" stroke-width="2"/>
+    <text x="20" y="27" fill="#101828" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">+ Add Transaction</text>
+  </g>
+
+  <g transform="translate(242 248)">
+    <rect x="3" y="3" width="144" height="44" rx="13" fill="#101828"/>
+    <rect width="144" height="44" rx="13" fill="#BDF478" stroke="#101828" stroke-width="2"/>
+    <text x="18" y="27" fill="#101828" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Explore Insights</text>
+  </g>
+
+  <g transform="translate(404 248)">
+    <rect width="146" height="44" rx="13" fill="#0866FF"/>
+    <text x="22" y="27" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Export Report</text>
+  </g>
+
+  <!-- Quick Action Chips -->
+  <g transform="translate(58 320)">
+    <rect width="84" height="34" rx="10" fill="#A8EBCF" stroke="#101828" stroke-width="1.5"/>
+    <text x="13" y="21" fill="#101828" font-family="Inter, sans-serif" font-size="12" font-weight="800">+ Income</text>
+
+    <rect x="94" width="88" height="34" rx="10" fill="#FF7139" stroke="#101828" stroke-width="1.5"/>
+    <text x="107" y="21" fill="#101828" font-family="Inter, sans-serif" font-size="12" font-weight="800">- Expense</text>
+
+    <rect x="192" width="80" height="34" rx="10" fill="#DCEBFF" stroke="#0866FF" stroke-width="1.5"/>
+    <text x="205" y="21" fill="#0047C7" font-family="Inter, sans-serif" font-size="12" font-weight="800">Transfer</text>
+
+    <rect x="282" width="76" height="34" rx="10" fill="#FFD447" stroke="#101828" stroke-width="1.5"/>
+    <text x="298" y="21" fill="#101828" font-family="Inter, sans-serif" font-size="12" font-weight="800">Budget</text>
+
+    <rect x="368" width="76" height="34" rx="10" fill="#C9BCFF" stroke="#101828" stroke-width="1.5"/>
+    <text x="384" y="21" fill="#101828" font-family="Inter, sans-serif" font-size="12" font-weight="800">Invoice</text>
+
+    <rect x="454" width="66" height="34" rx="10" fill="#BDF478" stroke="#101828" stroke-width="1.5"/>
+    <text x="466" y="21" fill="#101828" font-family="Inter, sans-serif" font-size="12" font-weight="800">+ Goal</text>
+  </g>
+  <text x="58" y="384" fill="#526175" font-family="Inter, sans-serif" font-size="12">Hover lifts -2px with [4,5] offset shadow; press compresses +2px toward [1,1]; reduced-motion safe.</text>
+
+  <!-- Right Card: Typography & Non-Color Status System -->
+  <rect x="592" y="198" width="532" height="206" rx="18" fill="#FFFFFF" stroke="#E0E7F0" stroke-width="1.5"/>
+  <text x="614" y="228" fill="#475569" font-family="Inter, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">INTER TABULAR TYPOGRAPHY &amp; STATUS SIGNALS</text>
+  <text x="614" y="268" fill="#101828" font-family="Inter, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.8">Your money, in focus.</text>
+  <text x="614" y="302" fill="#0866FF" font-family="Inter, sans-serif" font-size="24" font-weight="800">Rp 48.650.000  |  +Rp 10.200.000</text>
+
+  <g transform="translate(614 328)">
+    <rect width="84" height="28" rx="8" fill="#D9F7E9"/>
+    <text x="12" y="18" fill="#0E7A52" font-family="Inter, sans-serif" font-size="12" font-weight="800">+ Cleared</text>
+
+    <rect x="96" width="128" height="28" rx="8" fill="#FFD447" stroke="#101828" stroke-width="1.2"/>
+    <text x="108" y="18" fill="#101828" font-family="Inter, sans-serif" font-size="12" font-weight="800">! Near Limit 92%</text>
+
+    <rect x="236" width="102" height="28" rx="8" fill="#DC2626"/>
+    <text x="249" y="18" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="800">x Over 115%</text>
+
+    <rect x="350" width="136" height="28" rx="8" fill="#BDF478" stroke="#101828" stroke-width="1.2"/>
+    <text x="362" y="18" fill="#101828" font-family="Inter, sans-serif" font-size="12" font-weight="800">* Goal Completed</text>
+  </g>
+  <text x="614" y="384" fill="#526175" font-family="Inter, sans-serif" font-size="12">Every financial badge pairs symbol prefix + text label for color-blind accessibility.</text>
+</svg>

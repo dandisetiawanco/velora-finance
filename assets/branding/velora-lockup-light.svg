@@ -1,0 +1,12 @@
+<svg width="360" height="88" viewBox="0 0 360 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>VELORA Horizontal Lockup (Light Surface)</title>
+  <rect width="360" height="88" rx="18" fill="#FFFFFF" stroke="#E0E7F0" stroke-width="1.5"/>
+  <g transform="translate(26 17) scale(0.215)">
+    <path d="M4 4L86 4L150 206L98 250L4 4Z" fill="#0866FF"/>
+    <path d="M98 250L176 4L260 4L158 250L98 250Z" fill="#0047C7"/>
+    <path d="M200 4L260 4L236 66L200 4Z" fill="#FF7139"/>
+  </g>
+  <text x="102" y="59" fill="#101828" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.6">velora</text>
+  <circle cx="241" cy="54" r="5.5" fill="#FF7139"/>
+  <text x="260" y="51" fill="#475569" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.1">FINANCE</text>
+</svg>

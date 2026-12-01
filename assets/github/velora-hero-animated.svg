@@ -1,0 +1,143 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>VELORA Financial Intelligence - Commercial Preview Hero Banner</title>
+  <defs>
+    <linearGradient id="bgHero" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0866FF"/>
+      <stop offset="68%" stop-color="#0047C7"/>
+      <stop offset="100%" stop-color="#080E1C"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="420" rx="24"/>
+    </clipPath>
+    <style>
+      .bar-anim {
+        transform-box: fill-box;
+        transform-origin: bottom center;
+        animation: barPulse 4.6s ease-in-out infinite;
+      }
+      .bar-d1 { animation-delay: 0s; }
+      .bar-d2 { animation-delay: 0.35s; }
+      .bar-d3 { animation-delay: 0.7s; }
+      .bar-d4 { animation-delay: 1.05s; }
+      .bar-d5 { animation-delay: 1.4s; }
+      .spark-path {
+        stroke-dasharray: 420;
+        stroke-dashoffset: 420;
+        animation: drawSpark 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .float-geo {
+        animation: floatSlow 6s ease-in-out infinite;
+      }
+      @keyframes barPulse {
+        0%, 100% { transform: scaleY(1); }
+        50% { transform: scaleY(0.92); }
+      }
+      @keyframes drawSpark {
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bar-anim, .float-geo { animation: none; }
+        .spark-path { stroke-dashoffset: 0; animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="420" fill="url(#bgHero)"/>
+
+    <!-- Subtle Geometric Brand Motifs -->
+    <circle cx="1090" cy="40" r="190" fill="#3478FF" fill-opacity="0.22"/>
+    <circle cx="980" cy="410" r="145" fill="#FF7139" fill-opacity="0.24"/>
+    <rect class="float-geo" x="592" y="34" width="54" height="54" rx="14" transform="rotate(-11 592 34)" fill="#BDF478" stroke="#101828" stroke-width="2"/>
+
+    <!-- Left Brand & Value Column -->
+    <g transform="translate(56 48)">
+      <!-- Original VELORA Faceted V Mark -->
+      <g transform="scale(0.195)">
+        <path d="M4 4L86 4L150 206L98 250L4 4Z" fill="#FFFFFF"/>
+        <path d="M98 250L176 4L260 4L158 250L98 250Z" fill="#9BCBFF"/>
+        <path d="M200 4L260 4L236 66L200 4Z" fill="#FF7139"/>
+      </g>
+      <text x="66" y="40" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.4">velora</text>
+      <circle cx="186" cy="35" r="5" fill="#FF7139"/>
+
+      <!-- Commercial Preview Pill -->
+      <rect x="210" y="13" width="198" height="28" rx="8" fill="#FFD447" stroke="#101828" stroke-width="1.8"/>
+      <text x="223" y="31" fill="#101828" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.6">COMMERCIAL PREVIEW v0.1.0</text>
+
+      <!-- Headline & Tagline -->
+      <text x="0" y="102" fill="#BDF478" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="800" letter-spacing="1.6">FINANCIAL INTELLIGENCE PLATFORM</text>
+      <text x="0" y="162" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.8">Your money, in focus.</text>
+      <text x="0" y="200" fill="#DCEBFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="500">Make every rupiah count. Personal &amp; studio financial clarity.</text>
+
+      <!-- Signature Tactile Orange Pill Accent -->
+      <g transform="translate(0 232)">
+        <rect x="3" y="3" width="236" height="44" rx="13" fill="#101828"/>
+        <rect x="0" y="0" width="236" height="44" rx="13" fill="#FF7139" stroke="#101828" stroke-width="2"/>
+        <text x="24" y="27" fill="#101828" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="800">Exact Integer IDR Engine</text>
+      </g>
+
+      <g transform="translate(254 232)">
+        <rect x="0" y="0" width="222" height="44" rx="13" fill="#111B2C" fill-opacity="0.72" stroke="#9BCBFF" stroke-opacity="0.4" stroke-width="1.5"/>
+        <text x="20" y="27" fill="#F5F8FF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700">Personal + Business Studio</text>
+      </g>
+
+      <!-- NGOPREK DIGITAL Attribution -->
+      <text x="0" y="324" fill="#DCEBFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Engineered by NGOPREK DIGITAL  |  Connect. Collaborate. Create.  |  ngoprekdigital.site</text>
+    </g>
+
+    <!-- Right Live Financial Card & Animated Chart Preview -->
+    <g transform="translate(684 48)">
+      <rect x="4" y="4" width="460" height="324" rx="22" fill="#040812" fill-opacity="0.6"/>
+      <rect width="460" height="324" rx="22" fill="#111B2C" stroke="#29384F" stroke-width="1.5"/>
+
+      <!-- Card Header -->
+      <text x="24" y="34" fill="#9BCBFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="800" letter-spacing="0.9">TOTAL BALANCE | SAMPLE LEDGER</text>
+      <rect x="304" y="18" width="132" height="24" rx="7" fill="#BDF478" stroke="#101828" stroke-width="1.2"/>
+      <text x="317" y="34" fill="#101828" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="800">Savings Rate 55.3%</text>
+
+      <text x="24" y="76" fill="#F5F8FF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="34" font-weight="800" letter-spacing="-1">Rp 48.650.000</text>
+      <text x="24" y="100" fill="#4ADE80" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">+Rp 10.200.000 net cash flow reconciled</text>
+
+      <!-- Gridlines -->
+      <line x1="24" y1="142" x2="436" y2="142" stroke="#29384F" stroke-dasharray="4 4"/>
+      <line x1="24" y1="194" x2="436" y2="194" stroke="#29384F" stroke-dasharray="4 4"/>
+      <line x1="24" y1="246" x2="436" y2="246" stroke="#29384F"/>
+
+      <!-- Animated Grouped Income (Blue) & Expense (Orange) Bars -->
+      <rect class="bar-anim bar-d1" x="40" y="170" width="22" height="76" rx="6" fill="#60A5FA" fill-opacity="0.78"/>
+      <rect class="bar-anim bar-d1" x="66" y="202" width="22" height="44" rx="6" fill="#FF976D" fill-opacity="0.82"/>
+
+      <rect class="bar-anim bar-d2" x="118" y="158" width="22" height="88" rx="6" fill="#60A5FA" fill-opacity="0.82"/>
+      <rect class="bar-anim bar-d2" x="144" y="196" width="22" height="50" rx="6" fill="#FF976D" fill-opacity="0.82"/>
+
+      <rect class="bar-anim bar-d3" x="196" y="164" width="22" height="82" rx="6" fill="#60A5FA" fill-opacity="0.82"/>
+      <rect class="bar-anim bar-d3" x="222" y="192" width="22" height="54" rx="6" fill="#FF976D" fill-opacity="0.82"/>
+
+      <rect class="bar-anim bar-d4" x="274" y="150" width="22" height="96" rx="6" fill="#60A5FA" fill-opacity="0.88"/>
+      <rect class="bar-anim bar-d4" x="300" y="198" width="22" height="48" rx="6" fill="#FF976D" fill-opacity="0.85"/>
+
+      <rect class="bar-anim bar-d5" x="352" y="132" width="26" height="114" rx="7" fill="#3478FF"/>
+      <rect class="bar-anim bar-d5" x="382" y="196" width="26" height="50" rx="7" fill="#FF7139"/>
+
+      <!-- Animated Rising Sparkline -->
+      <path class="spark-path" d="M48 164 L128 150 L206 154 L284 140 L366 122 L422 114" stroke="#BDF478" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="422" cy="114" r="5" fill="#BDF478"/>
+
+      <!-- Month Labels -->
+      <text x="52" y="266" fill="#93A6C2" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600">Jul</text>
+      <text x="128" y="266" fill="#93A6C2" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600">Aug</text>
+      <text x="206" y="266" fill="#93A6C2" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600">Sep</text>
+      <text x="284" y="266" fill="#93A6C2" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600">Oct</text>
+      <text x="362" y="266" fill="#F5F8FF" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="800">Nov 26</text>
+
+      <!-- Footer Metadata -->
+      <rect x="24" y="282" width="412" height="28" rx="8" fill="#18263C"/>
+      <text x="36" y="300" fill="#A4B4CC" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600">Next.js 15  |  React 19  |  TypeScript  |  SQLite + Drizzle ORM</text>
+    </g>
+  </g>
+</svg>

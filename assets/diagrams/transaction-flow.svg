@@ -1,0 +1,64 @@
+<svg width="1160" height="250" viewBox="0 0 1160 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>VELORA Financial Transaction Processing Flow</title>
+  <rect width="1160" height="250" rx="20" fill="#080E1C" stroke="#29384F" stroke-width="1.5"/>
+
+  <text x="32" y="40" fill="#9BCBFF" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2">ATOMIC TRANSACTION &amp; RECONCILIATION FLOW</text>
+  <text x="32" y="64" fill="#F5F8FF" font-family="Inter, -apple-system, sans-serif" font-size="18.5" font-weight="800">End-to-End Integer IDR State Mutation Pipeline</text>
+
+  <!-- Step 1 -->
+  <rect x="32" y="94" width="160" height="114" rx="14" fill="#FF7139" stroke="#101828" stroke-width="2"/>
+  <text x="46" y="118" fill="#101828" font-family="Inter, sans-serif" font-size="10.5" font-weight="800">01. USER ACTION</text>
+  <text x="46" y="142" fill="#101828" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Add / Edit /</text>
+  <text x="46" y="160" fill="#101828" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Transfer Form</text>
+  <text x="46" y="186" fill="#182230" font-family="Inter, sans-serif" font-size="11">Native dialog modal</text>
+
+  <path d="M192 151 L212 151" stroke="#9BCBFF" stroke-width="2.2"/>
+  <polygon points="208,145 218,151 208,157" fill="#9BCBFF"/>
+
+  <!-- Step 2 -->
+  <rect x="218" y="94" width="166" height="114" rx="14" fill="#111B2C" stroke="#3478FF" stroke-width="1.5"/>
+  <text x="232" y="118" fill="#60A5FA" font-family="Inter, sans-serif" font-size="10.5" font-weight="800">02. VALIDATION</text>
+  <text x="232" y="142" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Zod Schema</text>
+  <text x="232" y="160" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Route Handler</text>
+  <text x="232" y="186" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">Positive integer IDR</text>
+
+  <path d="M384 151 L404 151" stroke="#9BCBFF" stroke-width="2.2"/>
+  <polygon points="400,145 410,151 400,157" fill="#9BCBFF"/>
+
+  <!-- Step 3 -->
+  <rect x="410" y="94" width="166" height="114" rx="14" fill="#111B2C" stroke="#24B47E" stroke-width="1.5"/>
+  <text x="424" y="118" fill="#4ADE80" font-family="Inter, sans-serif" font-size="10.5" font-weight="800">03. DOMAIN SERVICE</text>
+  <text x="424" y="142" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Workspace &amp;</text>
+  <text x="424" y="160" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Integrity Checks</text>
+  <text x="424" y="186" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">Account ownership</text>
+
+  <path d="M576 151 L596 151" stroke="#9BCBFF" stroke-width="2.2"/>
+  <polygon points="592,145 602,151 592,157" fill="#9BCBFF"/>
+
+  <!-- Step 4 -->
+  <rect x="602" y="94" width="166" height="114" rx="14" fill="#111B2C" stroke="#FFD447" stroke-width="1.5"/>
+  <text x="616" y="118" fill="#FFD447" font-family="Inter, sans-serif" font-size="10.5" font-weight="800">04. SQLITE TX</text>
+  <text x="616" y="142" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Atomic DB</text>
+  <text x="616" y="160" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Transaction</text>
+  <text x="616" y="186" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">Ledger + balance write</text>
+
+  <path d="M768 151 L788 151" stroke="#9BCBFF" stroke-width="2.2"/>
+  <polygon points="784,145 794,151 784,157" fill="#9BCBFF"/>
+
+  <!-- Step 5 -->
+  <rect x="794" y="94" width="166" height="114" rx="14" fill="#111B2C" stroke="#C9BCFF" stroke-width="1.5"/>
+  <text x="808" y="118" fill="#C9BCFF" font-family="Inter, sans-serif" font-size="10.5" font-weight="800">05. RECALCULATE</text>
+  <text x="808" y="142" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Balances &amp;</text>
+  <text x="808" y="160" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Budget Caps</text>
+  <text x="808" y="186" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">Net flow &amp; savings %</text>
+
+  <path d="M960 151 L980 151" stroke="#BDF478" stroke-width="2.2"/>
+  <polygon points="976,145 986,151 976,157" fill="#BDF478"/>
+
+  <!-- Step 6 -->
+  <rect x="986" y="94" width="142" height="114" rx="14" fill="#BDF478" stroke="#101828" stroke-width="2"/>
+  <text x="1000" y="118" fill="#101828" font-family="Inter, sans-serif" font-size="10.5" font-weight="800">06. LIVE UI</text>
+  <text x="1000" y="142" fill="#101828" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Dashboard</text>
+  <text x="1000" y="160" fill="#101828" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">Refresh</text>
+  <text x="1000" y="186" fill="#182230" font-family="Inter, sans-serif" font-size="11">Counters &amp; charts</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg width="1160" height="540" viewBox="0 0 1160 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>VELORA System Architecture Diagram</title>
+  <rect width="1160" height="540" rx="22" fill="#080E1C" stroke="#29384F" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" fill="#9BCBFF" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2">VELORA SYSTEM ARCHITECTURE (IMPLEMENTED v0.1.0)</text>
+  <text x="36" y="70" fill="#F5F8FF" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="800">Single-Process Next.js App Router + SQLite Exact Integer Financial Engine</text>
+
+  <!-- Layer 1: Presentation Layer -->
+  <rect x="36" y="98" width="1088" height="106" rx="16" fill="#111B2C" stroke="#3478FF" stroke-width="1.5"/>
+  <text x="56" y="124" fill="#60A5FA" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="800" letter-spacing="0.9">PRESENTATION LAYER (REACT 19 + NEXT.JS 15 APP ROUTER)</text>
+
+  <rect x="56" y="138" width="194" height="48" rx="10" fill="#18263C" stroke="#29384F"/>
+  <text x="72" y="159" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">App Shell &amp; Cmd+K</text>
+  <text x="72" y="176" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">Sidebar, Theme, Nav</text>
+
+  <rect x="266" y="138" width="204" height="48" rx="10" fill="#18263C" stroke="#29384F"/>
+  <text x="282" y="159" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">Flagship Dashboards</text>
+  <text x="282" y="176" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">Personal, Business, Charts</text>
+
+  <rect x="486" y="138" width="204" height="48" rx="10" fill="#18263C" stroke="#29384F"/>
+  <text x="502" y="159" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">Ledger &amp; Planning UI</text>
+  <text x="502" y="176" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">TanStack Table, Modals</text>
+
+  <rect x="706" y="138" width="194" height="48" rx="10" fill="#18263C" stroke="#29384F"/>
+  <text x="722" y="159" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">Invoices &amp; Reports</text>
+  <text x="722" y="176" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11">Editable A4 Print, CSV</text>
+
+  <rect x="916" y="138" width="188" height="48" rx="10" fill="#BDF478" stroke="#101828" stroke-width="1.5"/>
+  <text x="932" y="159" fill="#101828" font-family="Inter, sans-serif" font-size="12.5" font-weight="800">Showcase &amp; Intel UI</text>
+  <text x="932" y="176" fill="#182230" font-family="Inter, sans-serif" font-size="11">45s Demo, 9:16 Stage</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M580 204 L580 232" stroke="#9BCBFF" stroke-width="2.2"/>
+  <polygon points="574,228 586,228 580,238" fill="#9BCBFF"/>
+
+  <!-- Layer 2: API & Validation -->
+  <rect x="36" y="238" width="1088" height="82" rx="16" fill="#111B2C" stroke="#FF7139" stroke-width="1.5"/>
+  <text x="56" y="264" fill="#FF7139" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="800" letter-spacing="0.9">API &amp; VALIDATION LAYER (19 NEXT.JS ROUTE HANDLERS + ZOD SCHEMAS)</text>
+  <text x="56" y="290" fill="#E2EAF8" font-family="Inter, sans-serif" font-size="13" font-weight="600">/api/dashboard  |  /api/transactions  |  /api/accounts  |  /api/transfers  |  /api/budgets  |  /api/goals  |  /api/invoices  |  /api/intelligence  |  /api/showcase/reset</text>
+  <text x="56" y="309" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11.5">Strict server-side Zod validation (src/lib/validation.ts)  +  workspaceId scoping  +  consistent HTTP error handling</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M350 320 L350 348" stroke="#9BCBFF" stroke-width="2.2"/>
+  <polygon points="344,344 356,344 350,354" fill="#9BCBFF"/>
+  <path d="M880 320 L880 348" stroke="#BDF478" stroke-width="2.2"/>
+  <polygon points="874,344 886,344 880,354" fill="#BDF478"/>
+
+  <!-- Layer 3: Domain Services -->
+  <rect x="36" y="354" width="664" height="84" rx="16" fill="#111B2C" stroke="#24B47E" stroke-width="1.5"/>
+  <text x="56" y="380" fill="#4ADE80" font-family="Inter, sans-serif" font-size="11" font-weight="800" letter-spacing="0.9">FINANCIAL CALCULATION SERVICES (src/services/finance-service.ts + src/lib/money.ts)</text>
+  <text x="56" y="404" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13" font-weight="700">Exact Integer IDR Arithmetic  |  Atomic SQLite Transactions  |  Transfer &amp; Goal Non-Expense Rules</text>
+  <text x="56" y="424" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11.5">Opening/Closing Bridge, Budget Utilization States, Exact Invoice Totals (Discount + PPN), CSV Export</text>
+
+  <rect x="720" y="354" width="404" height="84" rx="16" fill="#111B2C" stroke="#C9BCFF" stroke-width="1.5"/>
+  <text x="740" y="380" fill="#C9BCFF" font-family="Inter, sans-serif" font-size="11" font-weight="800" letter-spacing="0.9">INTELLIGENCE SERVICE (PROVIDER-INDEPENDENT)</text>
+  <text x="740" y="404" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13" font-weight="700">RuleBasedIntelligenceProvider (Local Preview)</text>
+  <text x="740" y="424" fill="#93A6C2" font-family="Inter, sans-serif" font-size="11.5">User-controlled ledger permissions; no external LLM key</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <path d="M580 438 L580 458" stroke="#9BCBFF" stroke-width="2.2"/>
+  <polygon points="574,454 586,454 580,464" fill="#9BCBFF"/>
+
+  <!-- Layer 4: Persistence & Workspace Isolation -->
+  <rect x="36" y="464" width="1088" height="54" rx="14" fill="#18263C" stroke="#29384F" stroke-width="1.5"/>
+  <text x="56" y="496" fill="#F5F8FF" font-family="Inter, sans-serif" font-size="13.5" font-weight="800">SQLite (better-sqlite3 WAL) + Drizzle ORM (15 Tables)</text>
+
+  <rect x="498" y="476" width="186" height="30" rx="8" fill="#0866FF"/>
+  <text x="514" y="495" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">personal Workspace</text>
+
+  <rect x="698" y="476" width="196" height="30" rx="8" fill="#BDF478"/>
+  <text x="714" y="495" fill="#101828" font-family="Inter, sans-serif" font-size="11.5" font-weight="800">business Workspace</text>
+
+  <rect x="908" y="476" width="198" height="30" rx="8" fill="#FFD447"/>
+  <text x="922" y="495" fill="#101828" font-family="Inter, sans-serif" font-size="11.5" font-weight="800">showcase-* Isolated</text>
+</svg>
